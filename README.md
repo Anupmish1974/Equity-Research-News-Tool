@@ -1,4 +1,7 @@
 # Equity Research News Tool
+## 🚀 Live Demo
+
+https://equity-research-news-tool-fgzatdasjvxmujbz6dtvdp.streamlit.app/
 
 Streamlit app that fetches news with NewsAPI and writes grounded equity-research summaries with LangChain and Groq.
 
